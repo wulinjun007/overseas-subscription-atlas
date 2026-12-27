@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-scheme="v2" data-v2-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>海外订阅图鉴 · 把复杂流程拆成清晰的模块</title>
+  <meta name="description" content="一份来自实操聊天记录的可视化图鉴：网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单。一屏只讲一件事。" />
+  <meta property="og:title" content="海外订阅图鉴 · 把复杂流程拆成清晰的模块" />
+  <meta property="og:description" content="网络工具 / 设备隔离 / 海外账号 / 礼品卡 / 订阅避坑，9 张实操配图，一个模块讲一件事。" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#090a0e" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#map">跳到正文</a>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="海外订阅图鉴 · 回到顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <circle cx="12" cy="12" r="9.2" />
+            <path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.8 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.8-3.9-9.2S9.4 5.4 12 2.8Z" />
+          </svg>
+        </span>
+        <span class="brand-text">海外订阅图鉴</span>
+      </a>
+
+      <nav class="site-nav" aria-label="模块导航">
+        <a href="#map" data-link="map">全景</a>
+        <a href="#isolation" data-link="isolation">隔离</a>
+        <a href="#network" data-link="network">网络</a>
+        <a href="#apple" data-link="apple">Apple ID</a>
+        <a href="#google" data-link="google">谷歌账号</a>
+        <a href="#giftcard" data-link="giftcard">礼品卡</a>
+        <a href="#pitfalls" data-link="pitfalls">避坑</a>
+        <a href="#resources" data-link="resources">索引</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="打开导航菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航" hidden>
+      <a href="#map">00 · 全景</a>
+      <a href="#isolation">01 · 风险隔离</a>
+      <a href="#network">02 · 网络工具</a>
+      <a href="#apple">03 · 海外 Apple ID</a>
+      <a href="#google">04 · 谷歌账号</a>
+      <a href="#giftcard">05 · 礼品卡充值</a>
+      <a href="#pitfalls">06 · 避坑清单</a>
+      <a href="#resources">07 · 资源索引</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-content section-inner">
+        <p class="hero-kicker"><span class="dot"></span> 实操笔记 · 2026.12.27 · 9 张原图</p>
+        <h1 id="heroTitle">
+          把一套复杂流程，<br />
+          拆成<span class="hero-keyword" id="heroKeyword" aria-live="polite">看得懂的模块</span>
+        </h1>
+        <p class="hero-description">
+          网络工具、设备隔离、海外账号、礼品卡兑换、订阅避坑。<br class="desktop-only" />
+          一屏只讲一件事，重点突出，不把信息堆在一起。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--main" href="#map">从全景开始 <span class="btn-arrow">↓</span></a>
+          <a class="btn btn--ghost" href="#resources">直达资源索引 <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><b>07</b> 个模块</span>
+          <span><b>09</b> 张原图</span>
+          <span><b>09</b> 条来源链接</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#map" aria-label="向下滚动"><span></span></a>
+    </section>
+
+    <!-- ============ 00 Overview ============ -->
+    <section class="section" id="map" aria-labelledby="mapTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">00</span> OVERVIEW · 全景</p>
+        <h2 class="section-title" id="mapTitle">六步走完，<span>顺序不能乱</span></h2>
+
+        <div class="statement-card reveal">
+          <span class="statement-label">核心原则</span>
+          <p>先隔离，再注册；先余额，再订阅。</p>
+          <span class="statement-foot">所有看起来繁琐的细节，本质都在规避「账号串号」与「支付失败」。</span>
+        </div>
+
+        <ol class="step-rail">
+          <li class="step-item reveal"><a href="#network">
+            <span class="step-num">01</span>
+            <span class="step-name">网络工具</span>
+            <span class="step-desc">准备好工具，切换账号时锁定美国地区</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+          <li class="step-item reveal"><a href="#isolation">
+            <span class="step-num">02</span>
+            <span class="step-name">设备与账号隔离</span>
+            <span class="step-desc">独立设备 + 独立账号，退出国内 Apple 账户</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+          <li class="step-item reveal"><a href="#apple">
+            <span class="step-num">03</span>
+            <span class="step-name">海外 Apple ID</span>
+            <span class="step-desc">自注册优先；购买只挑独享且不登 iCloud</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+          <li class="step-item reveal"><a href="#google">
+            <span class="step-num">04</span>
+            <span class="step-name">谷歌账号 & GPT 注册</span>
+            <span class="step-desc">用海外账号注册 GPT，手机端免费使用</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+          <li class="step-item reveal"><a href="#giftcard">
+            <span class="step-num">05</span>
+            <span class="step-name">礼品卡兑换</span>
+            <span class="step-desc">按账号体系买对应礼品卡，充进商店余额</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+          <li class="step-item reveal"><a href="#pitfalls">
+            <span class="step-num">06</span>
+            <span class="step-name">手机端订阅 & 避坑</span>
+            <span class="step-desc">应用内自动扣款，绕开常见风控与更新问题</span>
+            <span class="step-arrow">→</span>
+          </a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 01 Isolation ============ -->
+    <section class="section section--alt" id="isolation" aria-labelledby="isolationTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">01</span> RISK BOUNDARY · 风险隔离</p>
+        <h2 class="section-title" id="isolationTitle">最重要的一件事：<span>别让两个账号碰面</span></h2>
+        <p class="section-lead reveal">切换账号导致国内账号被限制，是这份实操里反复强调的风险。解决办法不是「小心一点」，而是物理隔离。</p>
+
+        <figure class="visual-stage reveal">
+          <button class="visual-zoom" type="button" data-zoom="assets/risk-isolation.jpg" data-caption="01 · 退出国内 Apple 账户与媒体购买项目切换实操">
+            <img src="assets/risk-isolation.jpg" alt="iPhone 设置中退出登录并切换媒体与购买项目 Apple 账户的实操截图" loading="lazy" />
+            <span class="zoom-hint">点击放大原图 ↗</span>
+          </button>
+          <figcaption>实操路径：设置 → 顶部 Apple 账户 → 媒体与购买项目 → 退出登录 → 切换海外账号</figcaption>
+        </figure>
+
+        <div class="rule-grid">
+          <article class="rule-card reveal">
+            <span class="rule-index">A</span>
+            <h3>独立设备</h3>
+            <p>用 iPad、旧款 iPhone 或二手设备专门承载海外账号，不和国内主设备混用。</p>
+          </article>
+          <article class="rule-card reveal">
+            <span class="rule-index">B</span>
+            <h3>独立账号</h3>
+            <p>海外 Apple ID / 谷歌账号与国内账号完全分开，注册信息、邮箱、支付方式各自独立。</p>
+          </article>
+          <article class="rule-card reveal">
+            <span class="rule-index">C</span>
+            <h3>退出而非「点击切换」</h3>
+            <p>在「媒体与购买项目」里先退出原账号，再登录新账号；避免直接点切换导致关联。</p>
+          </article>
+        </div>
+
+        <a class="inline-source reveal" href="https://mp.weixin.qq.com/s/5DJTHvhh2LgNliEuO5bmtQ" target="_blank" rel="noopener noreferrer">
+          延伸阅读 · 账号切换与限制风险说明 <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 02 Network ============ -->
+    <section class="section" id="network" aria-labelledby="networkTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">02</span> NETWORK · 网络工具</p>
+        <h2 class="section-title" id="networkTitle">先备好工具，<span>再谈账号</span></h2>
+
+        <div class="split-feature reveal">
+          <div class="feature-copy">
+            <div class="feature-tag">STEP 01 · 起点</div>
+            <h3>ikuuu.top</h3>
+            <p>在用户中心购买网络工具，作为后续注册海外账号、切换商店地区的前置条件。</p>
+            <div class="callout">
+              <span class="callout-icon" aria-hidden="true">!</span>
+              <div>
+                <strong>实操踩坑</strong>
+                <p>切换账号时必须开启工具并设为<em>美国地区</em>，否则购买环节会直接报错。</p>
+              </div>
+            </div>
+            <a class="btn btn--main" href="https://ikuuu.top/user" target="_blank" rel="noopener noreferrer">前往 ikuuu.top <span class="btn-arrow">↗</span></a>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <div class="orb-card">
+              <svg viewBox="-200 -200 400 400" fill="none" stroke="currentColor" class="globe-lines">
+                <circle cx="0" cy="0" r="140" stroke-opacity="0.18" />
+                <ellipse cx="0" cy="0" rx="140" ry="52" stroke-opacity="0.28" />
+                <ellipse cx="0" cy="0" rx="140" ry="104" stroke-opacity="0.16" />
+                <ellipse cx="0" cy="0" rx="52" ry="140" stroke-opacity="0.28" />
+                <ellipse cx="0" cy="0" rx="104" ry="140" stroke-opacity="0.16" />
+                <path d="M-140 0H140M0 -140V140" stroke-opacity="0.14" />
+                <circle cx="112" cy="-42" r="9" class="signal-dot" />
+              </svg>
+              <div class="orb-caption"><span>US</span> 美国地区节点</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 Apple ID ============ -->
+    <section class="section section--alt" id="apple" aria-labelledby="appleTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">03</span> APPLE ID · 海外苹果账号</p>
+        <h2 class="section-title" id="appleTitle">一条主线，<span>五种获取途径</span></h2>
+        <p class="section-lead reveal">先看价格与配置对照，再决定「自己注册」还是「买独享号」。图中为 AccountBoy 美区套餐对比。</p>
+
+        <figure class="visual-stage visual-stage--wide reveal">
+          <button class="visual-zoom" type="button" data-zoom="assets/apple-price-table.jpg" data-caption="03 · AccountBoy 美区 Apple ID 套餐价格对比表">
+            <img src="assets/apple-price-table.jpg" alt="AccountBoy 美区 Apple ID 套餐价格对比表：标准号22.8元、特价号27.9元、老号、2美金礼品卡21元" loading="lazy" />
+            <span class="zoom-hint">点击放大原图 ↗</span>
+          </button>
+          <figcaption>标准号 ¥22.8（原价 ¥36）· 特价号 ¥27.9 · 老号需咨询 · iTunes 礼品卡 $2 ≈ ¥21，均为一次性买断</figcaption>
+        </figure>
+
+        <div class="gallery-head reveal">
+          <h3>途径图鉴 <span>4 个入口</span></h3>
+          <p>每张图对应一个获取方式，点击图片可查看原图细节</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="source-card reveal">
+            <button class="source-card__img" type="button" data-zoom="assets/accountboy.jpg" data-caption="途径 01 · AccountBoy 账号星球">
+              <img src="assets/accountboy.jpg" alt="AccountBoy 账号星球首页，展示 Apple ID、礼品卡等热卖商品" loading="lazy" />
+              <span class="zoom-hint">放大 ↗</span>
+            </button>
+            <div class="source-card__body">
+              <div class="source-card__top"><span class="mini-tag">01 · 套餐齐全</span><span>¥22.8 起</span></div>
+              <h4>AccountBoy</h4>
+              <p>美区 Apple ID 标准号 / 特价号 / 老号，以及 iTunes 礼品卡充值，中文界面人民币结算。</p>
+              <a class="card-link" href="https://www.accountboy.com/" target="_blank" rel="noopener noreferrer">accountboy.com <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="source-card reveal">
+            <button class="source-card__img" type="button" data-zoom="assets/duoduo.jpg" data-caption="途径 02 · 多多有货 美区 Apple ID 商品页">
+              <img src="assets/duoduo.jpg" alt="多多有货美区 Apple ID 独享号商品页，标价 6.5 元" loading="lazy" />
+              <span class="zoom-hint">放大 ↗</span>
+            </button>
+            <div class="source-card__body">
+              <div class="source-card__top"><span class="mini-tag">02 · 低价独享</span><span>¥6.5 起</span></div>
+              <h4>多多有货</h4>
+              <p>美区 Apple ID 独享号，页面明确标注「不含任何付费 app」，需按说明改密并换绑邮箱。</p>
+              <a class="card-link" href="https://duoduo.uno/buy/4" target="_blank" rel="noopener noreferrer">duoduo.uno/buy/4 <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="source-card reveal">
+            <button class="source-card__img" type="button" data-zoom="assets/guowaiid.jpg" data-caption="途径 03 · 国外ID.com 多地区 Apple ID 分类列表">
+              <img src="assets/guowaiid.jpg" alt="国外ID.com 的 Apple ID 分类商品列表，含多地区号" loading="lazy" />
+              <span class="zoom-hint">放大 ↗</span>
+            </button>
+            <div class="source-card__body">
+              <div class="source-card__top"><span class="mini-tag">03 · 多地区</span><span>¥12.8 起</span></div>
+              <h4>国外ID.com</h4>
+              <p>按地区与是否开通 iCloud 分类，包含美区、日区、港区等多个 Apple ID 条目。</p>
+              <a class="card-link" href="https://guowaiid.com/" target="_blank" rel="noopener noreferrer">guowaiid.com <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="source-card reveal">
+            <button class="source-card__img" type="button" data-zoom="assets/apple-official.jpg" data-caption="途径 04 · Apple 官方：如何创建新的 Apple 账户">
+              <img src="assets/apple-official.jpg" alt="Apple 官方支持页面：如何创建新的 Apple 账户" loading="lazy" />
+              <span class="zoom-hint">放大 ↗</span>
+            </button>
+            <div class="source-card__body">
+              <div class="source-card__top"><span class="mini-tag">04 · 零成本推荐</span><span>官方</span></div>
+              <h4>Apple 官方注册</h4>
+              <p>自己注册美区 Apple 账户，可控性最强、无找回与封号风险；补齐美区账单地址即可。</p>
+              <a class="card-link" href="https://support.apple.com/zh-cn/108647?device-type=mac" target="_blank" rel="noopener noreferrer">support.apple.com <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <a class="inline-source reveal" href="https://github.com/hzxkb1/apple-id" target="_blank" rel="noopener noreferrer">
+          补充参考 · GitHub：hzxkb1/apple-id 自助注册资料 <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 04 Google ============ -->
+    <section class="section" id="google" aria-labelledby="googleTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">04</span> GOOGLE · 谷歌账号</p>
+        <h2 class="section-title" id="googleTitle">走谷歌体系：<span>一个账号打通注册与充值</span></h2>
+
+        <div class="split-feature split-feature--reverse reveal">
+          <div class="feature-copy">
+            <div class="feature-tag">STEP 04 · 注册 GPT</div>
+            <h3>谷歌观察</h3>
+            <p>用海外谷歌账号注册 GPT，手机端可直接使用免费版；后续充值走 Google Play 礼品卡。</p>
+            <div class="price-chips" aria-label="页面可见价格示例">
+              <span>自动购买 ¥15</span>
+              <span>邮箱号 ¥28</span>
+              <span>老号 ¥32</span>
+              <span>十年老号 ¥108</span>
+            </div>
+            <a class="btn btn--main" href="https://gugeobserve.com/" target="_blank" rel="noopener noreferrer">前往 gugeobserve.com <span class="btn-arrow">↗</span></a>
+          </div>
+          <div class="feature-image">
+            <button class="visual-zoom" type="button" data-zoom="assets/gugeobserve.jpg" data-caption="04 · 谷歌观察：谷歌账号与邮箱商品列表">
+              <img src="assets/gugeobserve.jpg" alt="谷歌观察网站上的 Gmail 与谷歌账号商品列表及价格" loading="lazy" />
+              <span class="zoom-hint">点击放大原图 ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 Gift Card ============ -->
+    <section class="section section--alt" id="giftcard" aria-labelledby="giftcardTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">05</span> GIFT CARD · 礼品卡与订阅</p>
+        <h2 class="section-title" id="giftcardTitle">余额到位，<span>订阅自动扣款</span></h2>
+        <p class="section-lead reveal">按账号所属商店购买对应礼品卡：苹果账号买 Apple Gift Card，谷歌账号买 Google Play 礼品卡。</p>
+
+        <figure class="visual-stage reveal">
+          <button class="visual-zoom" type="button" data-zoom="assets/pockyt.jpg" data-caption="05 · Pockyt Shop：Apple Gift Card、ChatGPT、Google Play 等美区礼品卡">
+            <img src="assets/pockyt.jpg" alt="Pockyt Shop 礼品卡列表，包含 Apple Gift Card、ChatGPT、Google Play USA 等" loading="lazy" />
+            <span class="zoom-hint">点击放大原图 ↗</span>
+          </button>
+          <figcaption>Pockyt Shop · 支持 Apple Gift Card / Google Play USA / ChatGPT 等美区卡种</figcaption>
+        </figure>
+
+        <div class="flow-row">
+          <div class="flow-step reveal"><span>1</span><h3>选对卡种</h3><p>苹果体系选 Apple Gift Card，谷歌体系选 Google Play USA</p></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step reveal"><span>2</span><h3>兑换进商店</h3><p>在对应应用商店兑换，金额进入账户余额</p></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step reveal"><span>3</span><h3>手机端订阅</h3><p>App 内直接订阅，系统自动扣除商店余额</p></div>
+        </div>
+
+        <a class="btn btn--main btn--center reveal" href="https://shop.pockyt.io/brands/all#/pages/index/index" target="_blank" rel="noopener noreferrer">前往 Pockyt Shop <span class="btn-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <!-- ============ 06 Pitfalls ============ -->
+    <section class="section" id="pitfalls" aria-labelledby="pitfallsTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">06</span> CHECKLIST · 避坑清单</p>
+        <h2 class="section-title" id="pitfallsTitle">买号之前，<span>先看这三条</span></h2>
+
+        <div class="split-feature split-feature--reverse reveal">
+          <div class="feature-copy">
+            <div class="feature-tag">风险自查</div>
+            <ul class="check-list">
+              <li><b>优先自己注册</b><span>零成本、可控性强，避开找回与风控风险；美区账单地址可用免税州。</span></li>
+              <li><b>买号只挑「独享」且别登 iCloud</b><span>只用于 App Store 下载与订阅，登录设置顶部 iCloud 有锁机与丢数据风险；到手立刻改密、换绑救援邮箱。</span></li>
+              <li><b>警惕「黑卡 / 低价余额号」</b><span>大量低价付费 App 或预充值余额的号最容易触发苹果风控，连带封设备。</span></li>
+            </ul>
+            <div class="mini-pitfalls">
+              <p><b>App 更新报错</b>：更新认原始下载 ID，换号后常需卸载重装。</p>
+              <p><b>礼品卡交易</b>：只走正规渠道，别按陌生人要求用礼品卡做非官方交易。</p>
+            </div>
+          </div>
+          <div class="feature-image">
+            <button class="visual-zoom" type="button" data-zoom="assets/ai-safety.jpg" data-caption="06 · 美区 Apple ID 购买风险与优先自注册建议">
+              <img src="assets/ai-safety.jpg" alt="关于美区 Apple ID 优先自己注册、只挑独享号与常见踩坑的要点整理" loading="lazy" />
+              <span class="zoom-hint">点击放大原图 ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 Resource Index ============ -->
+    <section class="section section--alt" id="resources" aria-labelledby="resourcesTitle">
+      <div class="section-inner">
+        <p class="section-kicker"><span class="kicker-num">07</span> INDEX · 资源索引</p>
+        <h2 class="section-title" id="resourcesTitle">全部入口，<span>一页速查</span></h2>
+
+        <div class="index-grid">
+          <a class="index-row reveal" href="https://ikuuu.top/user" target="_blank" rel="noopener noreferrer"><span class="index-num">01</span><span class="index-main"><b>ikuuu.top</b><small>网络工具 · 切换账号设美国地区</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://mp.weixin.qq.com/s/5DJTHvhh2LgNliEuO5bmtQ" target="_blank" rel="noopener noreferrer"><span class="index-num">02</span><span class="index-main"><b>账号切换风险说明</b><small>微信公众号 · 避免国内账号被限制</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://github.com/hzxkb1/apple-id" target="_blank" rel="noopener noreferrer"><span class="index-num">03</span><span class="index-main"><b>hzxkb1/apple-id</b><small>GitHub · 海外 Apple ID 自助资料</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://www.accountboy.com/" target="_blank" rel="noopener noreferrer"><span class="index-num">04</span><span class="index-main"><b>AccountBoy</b><small>美区 Apple ID 与礼品卡 · ¥22.8 起</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://duoduo.uno/buy/4" target="_blank" rel="noopener noreferrer"><span class="index-num">05</span><span class="index-main"><b>多多有货</b><small>美区独享 Apple ID · ¥6.5 起</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://support.apple.com/zh-cn/108647?device-type=mac" target="_blank" rel="noopener noreferrer"><span class="index-num">06</span><span class="index-main"><b>Apple 官方支持</b><small>如何创建新的 Apple 账户</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://guowaiid.com/" target="_blank" rel="noopener noreferrer"><span class="index-num">07</span><span class="index-main"><b>国外ID.com</b><small>多地区 Apple ID · ¥12.8 起</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://gugeobserve.com/" target="_blank" rel="noopener noreferrer"><span class="index-num">08</span><span class="index-main"><b>谷歌观察</b><small>谷歌账号与 Gmail · ¥15 起</small></span><span class="index-go">↗</span></a>
+          <a class="index-row reveal" href="https://shop.pockyt.io/brands/all#/pages/index/index" target="_blank" rel="noopener noreferrer"><span class="index-num">09</span><span class="index-main"><b>Pockyt Shop</b><small>Apple / Google Play / ChatGPT 礼品卡</small></span><span class="index-go">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <div>
+        <b>海外订阅图鉴</b>
+        <p>整理自 2026-12-27 微信实操聊天记录与 9 张原图，仅作个人资料归档与可视化索引。</p>
+      </div>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+    <div class="section-inner footer-note">
+      所有商品、价格与条款以各平台实时页面为准；使用第三方服务前请自行核实合规性与账号安全。
+    </div>
+  </footer>
+
+  <!-- ============ Lightbox ============ -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭预览">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
